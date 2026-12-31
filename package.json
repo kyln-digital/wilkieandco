@@ -133,7 +133,7 @@
   "pnpm": {
     "overrides": {
       "handlebars": "^4.7.10",
-      "protobufjs": "~7.5.5",
+      "protobufjs": "7.6.6",
       "cross-spawn": "7.1.2"
     }
   }
